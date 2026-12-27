@@ -35,10 +35,10 @@ Use the `thorchain` MCP server. Everything here is read-only.
 3. Keep `available` pools for anything a user could trade. The list also holds `staged` pools, which take no swaps yet; name them only when the user asks about new pools.
 4. Call `get_pool` or `get_pool_stats` only for the few pools you report on.
 
-## Known gaps in the answers
+## What the answers leave out
 
-- `get_pool_stats` may return `poolAPY` and `volume24h` as empty strings. Then say that the server gives no APY or 24-hour volume for that pool; don't compute one.
-- `swapVolume`, `swapCount`, `totalFees` and the other counters in `get_pool_stats` don't say which period they cover. Report them as totals from that source, never as 24-hour or 30-day figures.
+- `get_pool_stats` reads Midgard's pool stats, where `poolAPY` and `volume24h` come back empty. Say that these tools give no APY or 24-hour volume for the pool; don't compute one.
+- `swapVolume`, `swapCount`, `totalFees` and the other counters in `get_pool_stats` cover Midgard's default window, the last 14 days. Report them as 14-day figures, never as 24-hour, 30-day or all-time ones. Volumes and fees are in RUNE base units (1e8).
 - Pool status is written `available` in `list_pools` and `Available` in `get_pool`; treat them as the same.
 - Every answer carries `_metadata`: `source_used` (`thornode` or `midgard`), `canonical` and `fetched_at`. The two sources can differ by a few percent in depth. Give `fetched_at` with the figures, and name the source when the user compares numbers across tools.
 - An unknown asset comes back as an error ("pool ... doesn't exist"). Check the identifier with `list_pools` before telling the user that a pool is missing.
