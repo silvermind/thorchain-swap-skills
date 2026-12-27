@@ -1,4 +1,4 @@
-# thorchain-claude-plugin
+# thorchain-swap-skills
 
 **Unofficial draft.** A sample Claude plugin bundle for the THORChain MCP server, written as a proposal for the THORChain developers. It is not published by, endorsed by or affiliated with THORChain. If the THORChain team takes it over, it would move to a repository they own.
 
@@ -28,7 +28,7 @@ The MCP server gives Claude the tools; this bundle adds the skills that teach Cl
 In Claude Code:
 
 ```
-/plugin install thorchain-claude-plugin --marketplace silvermind/thorchain-claude-plugin
+/plugin install thorchain-swap-skills --marketplace silvermind/thorchain-swap-skills
 ```
 
 Then ask, for example: "How much ETH would I get for 0.5 BTC on THORChain?" or "Did my swap go through? The deposit hash is …".

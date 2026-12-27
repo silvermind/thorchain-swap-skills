@@ -1,9 +1,12 @@
 {
-  "name": "thorchain-claude-plugin",
-  "owner": { "name": "silvermind" },
+  "name": "thorchain-swap-skills",
+  "description": "Unofficial draft marketplace holding one plugin: skills for the THORChain MCP server.",
+  "owner": {
+    "name": "silvermind"
+  },
   "plugins": [
     {
-      "name": "thorchain-claude-plugin",
+      "name": "thorchain-swap-skills",
       "source": "./",
       "description": "Unofficial draft: skills for THORChain swaps, pools and network status with the THORChain MCP server."
     }
