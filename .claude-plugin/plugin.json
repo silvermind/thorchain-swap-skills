@@ -1,0 +1,13 @@
+{
+  "name": "thorchain-claude-plugin",
+  "version": "0.1.0",
+  "description": "Unofficial draft: skills that teach Claude to quote, prepare and track THORChain swaps and to read pools and network status with the THORChain MCP server. It never moves funds.",
+  "author": {
+    "name": "silvermind",
+    "url": "https://github.com/silvermind"
+  },
+  "homepage": "https://github.com/silvermind/thorchain-claude-plugin",
+  "repository": "https://github.com/silvermind/thorchain-claude-plugin",
+  "license": "MIT",
+  "keywords": ["thorchain", "swap", "cross-chain", "mcp"]
+}

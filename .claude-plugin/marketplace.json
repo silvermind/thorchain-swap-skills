@@ -1,0 +1,11 @@
+{
+  "name": "thorchain-claude-plugin",
+  "owner": { "name": "silvermind" },
+  "plugins": [
+    {
+      "name": "thorchain-claude-plugin",
+      "source": "./",
+      "description": "Unofficial draft: skills for THORChain swaps, pools and network status with the THORChain MCP server."
+    }
+  ]
+}
